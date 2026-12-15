@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "graftcode-inventory-service": {
+      "type": "http",
+      "url": "http://localhost:8080/mcp"
+    }
+  }
+}

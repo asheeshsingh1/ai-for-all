@@ -1,0 +1,17 @@
+services:
+  inventory-gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: graftcode-inventory-gateway
+    ports:
+      - "8080:80"
+      - "8081:81"
+    env_file:
+      - .env
+    volumes:
+      - inventory_data:/usr/app/data
+    restart: unless-stopped
+
+volumes:
+  inventory_data:
